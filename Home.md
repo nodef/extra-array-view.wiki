@@ -1,1 +1,1 @@
-Welcome to the extra-arrayview wiki!
+Welcome to the extra-array-view wiki!
